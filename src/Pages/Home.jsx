@@ -2,7 +2,7 @@ import React from 'react'
 
 const Home = () => {
   return (
-    <div className='text-[24px] text-center font-bold'>
+    <div className='text-[34px] text-center font-bold'>
       Home
     </div>
   )
