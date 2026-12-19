@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-      <div className="">
+      <div className="bg-amber-300 w-full h-34">
 
       </div>
     </>
