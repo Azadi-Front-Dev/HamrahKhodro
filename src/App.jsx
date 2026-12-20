@@ -6,6 +6,7 @@ import Notfound from "./Pages/Notfound";
 import Signin from "./Pages/auth/Signin";
 import { useRoutes } from "react-router-dom";
 import SendOTP from "./Pages/auth/SendOTP";
+import Terms from "./Pages/auth/Terms";
 
 const routes = [
   // {path:'', element:<></>}
@@ -14,6 +15,7 @@ const routes = [
   { path: "/login", element: <Login /> },
   { path: "/signin", element: <Signin /> },
   { path: "/verify", element: <SendOTP /> },
+  { path: "/terms", element: <Terms /> },
 ];
 function App() {
   const router = useRoutes(routes);
