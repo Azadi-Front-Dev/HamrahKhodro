@@ -12,14 +12,13 @@ const OTP_LENGTH = 6;
 const RESEND_TIME = 120;
 
 export default function SendOTP() {
-  const location = useLocation();
-
-  const phone = location.state?.phone || "";
-  const navigate = useNavigate();
-
   const [timer, setTimer] = useState(RESEND_TIME);
   const [apiError, setApiError] = useState("");
 
+  const location = useLocation();
+  const previousPage = location.state?.from || "/Signin";
+  const phone = location.state?.phone || "";
+  const navigate = useNavigate();
   const inputRefs = useRef([]);
 
   const {
@@ -187,7 +186,7 @@ export default function SendOTP() {
           {/* Edeit Phone Number */}
           <div className="flex  items-center justify-between">
             <Link
-              to={"/login"}
+              to={previousPage}
               className="flex items-center gap-1 text-[12px] font-semibold text-blue-600 hover:text-blue-700 my-4"
             >
               <EditRoundedIcon sx={{ fontSize: 15 }} />

@@ -26,7 +26,11 @@ export default function Signup() {
 
   const sendform = (data) => {
     console.log(data);
-    navigate("/verify");
+    navigate("/verify", {
+      state: {
+        from: location.pathname,
+      },
+    });
   };
 
   return (

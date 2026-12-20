@@ -43,7 +43,11 @@ export default function LoginPage() {
   };
   const sendform = (data) => {
     console.log(data);
-    navigate("/verify");
+    navigate("/verify", {
+      state: {
+        from: location.pathname,
+      },
+    });
   };
 
   return (
