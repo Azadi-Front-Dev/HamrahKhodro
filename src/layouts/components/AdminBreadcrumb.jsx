@@ -1,4 +1,3 @@
-
 import { Link, useLocation } from "react-router-dom";
 import { FiChevronLeft, FiHome } from "react-icons/fi";
 import { adminMenu } from "../../config/adminMenu";
@@ -22,9 +21,7 @@ const AdminBreadcrumb = () => {
 
   const currentItem = findMenuItem(adminMenu, currentPath);
 
-  const segments = currentPath
-    .split("/")
-    .filter(Boolean);
+  const segments = currentPath.split("/").filter(Boolean);
 
   const breadcrumbs = segments.map((segment, index) => {
     const path = `/${segments.slice(0, index + 1).join("/")}`;
@@ -56,14 +53,9 @@ const AdminBreadcrumb = () => {
             <FiChevronLeft size={14} className="text-slate-400" />
 
             {index === array.length - 1 ? (
-              <span className="font-semibold text-slate-800">
-                {item.title}
-              </span>
+              <span className="font-semibold text-slate-800">{item.title}</span>
             ) : (
-              <Link
-                to={item.path}
-                className="transition hover:text-blue-600"
-              >
+              <Link to={item.path} className="transition hover:text-blue-600">
                 {item.title}
               </Link>
             )}

@@ -1,11 +1,5 @@
-
 import { useState } from "react";
-import {
-  FiBell,
-  FiCheck,
-  FiCheckCircle,
-  FiX,
-} from "react-icons/fi";
+import { FiBell, FiCheck, FiCheckCircle, FiX } from "react-icons/fi";
 
 const initialNotifications = [
   {
@@ -35,21 +29,17 @@ const NotificationDropdown = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [notifications, setNotifications] = useState(initialNotifications);
 
-  const unreadCount = notifications.filter(
-    (item) => item.unread
-  ).length;
+  const unreadCount = notifications.filter((item) => item.unread).length;
 
   const markAllAsRead = () => {
     setNotifications((prev) =>
-      prev.map((item) => ({ ...item, unread: false }))
+      prev.map((item) => ({ ...item, unread: false })),
     );
   };
 
   const markAsRead = (id) => {
     setNotifications((prev) =>
-      prev.map((item) =>
-        item.id === id ? { ...item, unread: false } : item
-      )
+      prev.map((item) => (item.id === id ? { ...item, unread: false } : item)),
     );
   };
 
@@ -85,9 +75,7 @@ const NotificationDropdown = () => {
             {/* Header */}
             <div className="flex items-center justify-between border-b border-slate-100 px-4 py-4">
               <div>
-                <h3 className="text-sm font-bold text-slate-800">
-                  اعلان‌ها
-                </h3>
+                <h3 className="text-sm font-bold text-slate-800">اعلان‌ها</h3>
                 <p className="mt-1 text-[11px] text-slate-400">
                   {unreadCount} اعلان خوانده‌نشده
                 </p>

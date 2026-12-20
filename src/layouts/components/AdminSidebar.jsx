@@ -1,9 +1,8 @@
 import { useState } from "react";
-
 import { FiTruck, FiSearch, FiSidebar, FiX } from "react-icons/fi";
-
 import { adminMenu } from "../../config/adminMenu";
 import SidebarMenuItem from "./SidebarMenuItem";
+import Logo from "../../Components/Logo";
 
 const AdminSidebar = ({ collapsed, mobileOpen, onClose }) => {
   const [search, setSearch] = useState("");
@@ -32,45 +31,13 @@ const AdminSidebar = ({ collapsed, mobileOpen, onClose }) => {
 
       <aside
         className={`
-          fixed right-0 top-0 z-50
-          flex h-dvh flex-col
-          border-l border-slate-200
-          bg-white shadow-sm
-          transition-all duration-300
-          ${collapsed ? "lg:w-[84px]" : "lg:w-[270px]"}
-          w-[270px]
-          ${mobileOpen ? "translate-x-0" : "translate-x-full"}
-          lg:translate-x-0
+          fixed right-0 top-0 z-50 flex h-dvh flex-col border-l border-slate-200 bg-white shadow-sm transition-all duration-300 ${collapsed ? "lg:w-21" : "lg:w-67"} w-67 ${mobileOpen ? "translate-x-0" : "translate-x-full"} lg:translate-x-0
         `}
       >
         {/* Logo */}
-        <div className="flex h-[76px] shrink-0 items-center justify-between border-b border-slate-100 px-5">
-          <div
-            className={`flex items-center gap-3 ${
-              collapsed ? "lg:mx-auto" : ""
-            }`}
-          >
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white shadow-md shadow-blue-600/20">
-              <FiTruck size={24} />
-            </div>
-
-            {!collapsed && (
-              <div className="hidden min-w-0 lg:block">
-                <h1 className="text-sm font-extrabold text-slate-800">
-                  همراه خودرو
-                </h1>
-                <p className="mt-1 text-[10px] text-slate-400">
-                  سامانه مدیریت هوشمند خودرو
-                </p>
-              </div>
-            )}
-
-            <div className="lg:hidden">
-              <h1 className="text-sm font-extrabold text-slate-800">
-                همراه خودرو
-              </h1>
-              <p className="mt-1 text-[10px] text-slate-400">سامانه مدیریت</p>
-            </div>
+        <div className="flex h-19 shrink-0 items-center justify-between border-b border-slate-100 px-5">
+          <div className={`${!collapsed ?"":"hidden"}`}>
+            <Logo />
           </div>
 
           {/* Mobile Close */}
@@ -98,7 +65,7 @@ const AdminSidebar = ({ collapsed, mobileOpen, onClose }) => {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="جستجو در منو..."
-                className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 pr-10 pl-3 text-xs outline-none transition focus:border-blue-400 focus:bg-white focus:ring-2 focus:ring-blue-100"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 pr-10 pl-3 text-xs outline-none "
               />
             </div>
           </div>
@@ -125,7 +92,7 @@ const AdminSidebar = ({ collapsed, mobileOpen, onClose }) => {
 
           {filteredMenu.length === 0 && (
             <p className="py-8 text-center text-xs text-slate-400">
-              موردی پیدا نشد.
+              موردی پیدا نشد!
             </p>
           )}
         </nav>
@@ -137,9 +104,7 @@ const AdminSidebar = ({ collapsed, mobileOpen, onClose }) => {
               collapsed ? "lg:justify-center" : ""
             }`}
           >
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-100 text-sm font-bold text-blue-700">
-              م
-            </div>
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-100 text-sm font-bold text-blue-700"></div>
 
             {!collapsed && (
               <div className="hidden min-w-0 lg:block">

@@ -2,9 +2,9 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { Link, useNavigate } from "react-router-dom";
 import { zodResolver } from "@hookform/resolvers/zod";
-import BuildRoundedIcon from "@mui/icons-material/BuildRounded";
 import SectionForm from "../../Components/auth/login/SectionForm";
 import { phoneSchema, otpSchema } from "../../Validators/LoginSchema";
+import Logo from "../../Components/Logo";
 
 export default function LoginPage() {
   const navigate = useNavigate();
@@ -55,20 +55,9 @@ export default function LoginPage() {
         {/* بخش فرم */}
         <section className="flex flex-col justify-center px-6 py-10 sm:px-12 lg:px-14">
           {/* لوگو */}
-          <Link
-            to="/"
-            className="flex items-center justify-center mx-auto mb-12 gap-3 w-fit"
-          >
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-600 text-white font-black text-xl">
-              <BuildRoundedIcon />
-            </div>
-            <div>
-              <h1 className="text-xl font-black text-slate-900">همراه خودرو</h1>
-              <p className="text-xs text-slate-400">همراه مطمئن خودروی شما</p>
-            </div>
-          </Link>
+          <Logo />
 
-          <div className="mb-8">
+          <div className="my-8">
             <h2 className="mb-3 font-bold text-[28px] text-center text-slate-900">
               ورود به حساب کاربری
             </h2>
@@ -123,7 +112,7 @@ export default function LoginPage() {
             <Link to="/terms" className="text-blue-600 hover:underline ">
               قوانین و مقررات
             </Link>
-            این سامانه است 
+            این سامانه است
           </p>
 
           <div className="mt-10 border-t border-slate-100 pt-6 text-center">

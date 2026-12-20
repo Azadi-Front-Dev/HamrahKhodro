@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 
 import {
@@ -12,10 +11,7 @@ import {
 import NotificationDropdown from "./NotificationDropdown";
 import ProfileDropdown from "./ProfileDropdown";
 
-const AdminHeader = ({
-  onToggleSidebar,
-  onOpenMobileSidebar,
-}) => {
+const AdminHeader = ({ onToggleSidebar, onOpenMobileSidebar }) => {
   const [dateTime, setDateTime] = useState(new Date());
   const [search, setSearch] = useState("");
 
@@ -49,11 +45,9 @@ const AdminHeader = ({
   };
 
   return (
-    <header className="sticky top-0 z-30 flex h-[70px] shrink-0 items-center justify-between gap-3 border-b border-slate-200 bg-white/95 px-4 backdrop-blur-md sm:px-6 lg:px-7">
-
+    <header className="sticky top-0 z-30 flex h-18 shrink-0 items-center justify-between gap-3 border-b border-slate-200 bg-white/95 px-4 backdrop-blur-md sm:px-6 lg:px-7">
       {/* Right Section */}
       <div className="flex min-w-0 items-center gap-2">
-
         {/* Mobile Sidebar Button */}
         <button
           type="button"
@@ -75,7 +69,7 @@ const AdminHeader = ({
         </button>
 
         {/* Search */}
-        <div className="relative hidden w-[220px] md:block lg:w-[300px] xl:w-[380px]">
+        <div className="relative hidden w-55 md:block lg:w-75 xl:w-95">
           <FiSearch
             size={17}
             className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400"
@@ -86,31 +80,25 @@ const AdminHeader = ({
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="جستجو در بخش‌های سامانه..."
-            className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 pr-10 pl-3 text-xs outline-none transition focus:border-blue-400 focus:bg-white focus:ring-2 focus:ring-blue-100"
+            className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 pr-10 pl-3 text-xs outline-none"
           />
         </div>
-
       </div>
 
       {/* Left Section */}
       <div className="flex shrink-0 items-center gap-2">
-
         {/* Date */}
         <div className="hidden items-center gap-2 rounded-xl border border-slate-200 px-3 py-2 text-slate-500 xl:flex">
           <FiCalendar size={15} />
 
-          <span className="text-[11px]">
-            {date}
-          </span>
+          <span className="text-[11px]">{date}</span>
         </div>
 
         {/* Time */}
-        <div className="hidden items-center gap-2 rounded-xl border border-slate-200 px-3 py-2 text-slate-500 lg:flex">
+        <div className="w-25 hidden items-center gap-2 rounded-xl border border-slate-200 px-3 py-2 text-slate-500 lg:flex">
           <FiClock size={15} />
 
-          <span className="text-[11px] tabular-nums">
-            {time}
-          </span>
+          <span className="text-[11px] tabular-nums">{time}</span>
         </div>
 
         {/* Fullscreen */}
@@ -130,9 +118,7 @@ const AdminHeader = ({
         <div className="border-r border-slate-200 pr-2">
           <ProfileDropdown />
         </div>
-
       </div>
-
     </header>
   );
 };
