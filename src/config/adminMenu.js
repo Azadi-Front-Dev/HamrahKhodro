@@ -1,7 +1,7 @@
+
 import {
   FiGrid,
   FiUsers,
-  FiTruck,
   FiTool,
   FiLifeBuoy,
   FiMapPin,
@@ -12,6 +12,7 @@ import {
   FiSettings,
   FiShield,
 } from "react-icons/fi";
+import { FaCar } from "react-icons/fa";
 
 export const adminMenu = [
   {
@@ -38,7 +39,7 @@ export const adminMenu = [
 
   {
     title: "مدیریت خودروها",
-    icon: FiTruck,
+    icon: FaCar,
     children: [
       {
         title: "لیست خودروها",

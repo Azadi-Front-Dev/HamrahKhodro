@@ -31,10 +31,10 @@ export default function Terms() {
 
           {/* Back Button */}
           <Link
-            to="/login"
+            to="/Signin"
             className="flex items-center gap-2 rounded-xl border border-slate-200 px-4 py-2.5 text-xs  text-slate-600 "
           >
-            بازگشت
+            بازگشت به صفحه ورود
             <ArrowBackRoundedIcon sx={{ fontSize: 16 }} />
           </Link>
         </div>
@@ -58,8 +58,8 @@ export default function Terms() {
           </h1>
 
           <p className="max-w-300 text-sm leading-8 text-blue-100 sm:text-base">
-            برای تجربه بهتر، مطمئن‌ تر و شفاف‌ تر در استفاده از خدمات همراه خودرو،
-            لطفاً پیش از ثبت نام، قوانین و مقررات زیر را مطالعه کنید
+            برای تجربه بهتر، مطمئن‌ تر و شفاف‌ تر در استفاده از خدمات همراه
+            خودرو، لطفاً پیش از ثبت نام، قوانین و مقررات زیر را مطالعه کنید
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3 text-xs text-blue-100">
@@ -78,7 +78,9 @@ export default function Terms() {
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[270px_1fr] lg:py-14">
         {/* Sidebar */}
         <aside className="h-fit rounded-2xl border border-slate-100 bg-white p-5 shadow-sm lg:sticky lg:top-24">
-          <h3 className="mb-4 text-sm font-bold text-slate-800">فهرست قوانین و مقررات</h3>
+          <h3 className="mb-4 text-sm font-bold text-slate-800">
+            فهرست قوانین و مقررات
+          </h3>
 
           <nav className="space-y-1">
             {termsSections.map((section, index) => (
@@ -151,14 +153,13 @@ export default function Terms() {
                 </p>
               </div>
             </div>
-
           </section>
-            <Link
-              to="/login"
-              className="mt-6 flex h-12 items-center justify-center rounded-xl bg-blue-600 text-sm font-bold text-white transition hover:bg-blue-700"
-            >
-              بازگشت به صفحه ورود
-            </Link>
+          <Link
+            to="/Signup"
+            className="mt-6 flex h-12 items-center justify-center rounded-xl bg-blue-600 text-sm font-bold text-white transition hover:bg-blue-700"
+          >
+            ورود به صفحه ثبت نام
+          </Link>
         </div>
       </div>
 

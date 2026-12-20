@@ -1,9 +1,9 @@
 import "./App.css";
 import Home from "./Pages/Home";
 import { useState } from "react";
-import Login from "./Pages/auth/Login";
-import Notfound from "./Pages/Notfound";
 import Signin from "./Pages/auth/Signin";
+import Notfound from "./Pages/Notfound";
+import Signup from "./Pages/auth/Signup";
 import { useRoutes } from "react-router-dom";
 import SendOTP from "./Pages/auth/SendOTP";
 import Terms from "./Pages/auth/Terms";
@@ -13,11 +13,11 @@ const routes = [
   // {path:'', element:<></>}
   { path: "/", element: <Home /> },
   { path: "/*", element: <Notfound /> },
-  { path: "/login", element: <Login /> },
+  { path: "/Signin", element: <Signin /> },
   { path: "/terms", element: <Terms /> },
-  { path: "/signin", element: <Signin /> },
+  { path: "/signup", element: <Signup /> },
   { path: "/verify", element: <SendOTP /> },
-  { path: "/Admin", element: <AdminLayout /> },
+  { path: "/admin", element: <AdminLayout /> },
 ];
 function App() {
   const router = useRoutes(routes);
