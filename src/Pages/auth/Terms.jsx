@@ -16,7 +16,7 @@ export default function Terms() {
       <header className="sticky top-0 z-20 border-b border-slate-100 bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3">
+          <div className="flex items-center gap-3">
             <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white">
               <BuildRoundedIcon />
             </div>
@@ -27,7 +27,7 @@ export default function Terms() {
                 همراه مطمئن خودروی شما
               </p>
             </div>
-          </Link>
+          </div>
 
           {/* Back Button */}
           <Link
@@ -78,7 +78,7 @@ export default function Terms() {
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[270px_1fr] lg:py-14">
         {/* Sidebar */}
         <aside className="h-fit rounded-2xl border border-slate-100 bg-white p-5 shadow-sm lg:sticky lg:top-24">
-          <h3 className="mb-4 text-sm font-bold text-slate-800">فهرست مطالب</h3>
+          <h3 className="mb-4 text-sm font-bold text-slate-800">فهرست قوانین و مقررات</h3>
 
           <nav className="space-y-1">
             {termsSections.map((section, index) => (
@@ -152,13 +152,13 @@ export default function Terms() {
               </div>
             </div>
 
+          </section>
             <Link
               to="/login"
               className="mt-6 flex h-12 items-center justify-center rounded-xl bg-blue-600 text-sm font-bold text-white transition hover:bg-blue-700"
             >
               بازگشت به صفحه ورود
             </Link>
-          </section>
         </div>
       </div>
 

@@ -119,11 +119,11 @@ export default function LoginPage() {
           </form>
 
           <p className=" flex items-center justify-center flex-wrap mt-7 text-center text-xs leading-6 text-slate-400 gap-1">
-            با ورود به همراه خودرو با
+            ثبت نام در همراه خودرو به منزله پذیرش
             <Link to="/terms" className="text-blue-600 hover:underline ">
               قوانین و مقررات
             </Link>
-            این سامانه موافقت می ‌کنید
+            این سامانه است 
           </p>
 
           <div className="mt-10 border-t border-slate-100 pt-6 text-center">
