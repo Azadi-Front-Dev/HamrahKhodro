@@ -13,7 +13,7 @@ const ProfileDropdown = () => {
     localStorage.removeItem("token");
     localStorage.removeItem("user");
 
-    navigate("/login");
+    navigate("/Signin");
   };
 
   return (

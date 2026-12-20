@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: "Vazirmatn";
+  font-family: "Vazir";
   src: url("/Fonts/Vazir/Vazir.woff2") format("woff2");
   font-weight: 900;
   font-style: normal;
@@ -9,7 +9,7 @@
 }
 
 * {
-  font-family: "Vazirmatn", sans-serif;
+  font-family: "Vazir", sans-serif;
 }
 
 body {
