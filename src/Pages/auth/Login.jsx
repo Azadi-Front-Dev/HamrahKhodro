@@ -43,7 +43,7 @@ export default function LoginPage() {
   };
   const sendform = (data) => {
     console.log(data);
-    navigate('/verify')
+    navigate("/verify");
   };
 
   return (
@@ -118,12 +118,12 @@ export default function LoginPage() {
             </button>
           </form>
 
-          <p className="mt-7 text-center text-xs leading-6 text-slate-400">
-            با ورود به کارآپ، با
-            <Link to="/terms" className="text-blue-600 hover:underline">
+          <p className=" flex items-center justify-center flex-wrap mt-7 text-center text-xs leading-6 text-slate-400 gap-1">
+            با ورود به همراه خودرو با
+            <Link to="/terms" className="text-blue-600 hover:underline ">
               قوانین و مقررات
             </Link>
-            و حریم خصوصی موافقت می ‌کنید
+            این سامانه موافقت می ‌کنید
           </p>
 
           <div className="mt-10 border-t border-slate-100 pt-6 text-center">
