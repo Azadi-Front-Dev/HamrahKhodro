@@ -7,6 +7,7 @@ import BuildRoundedIcon from "@mui/icons-material/BuildRounded";
 import { useLocation, useNavigate, Link } from "react-router-dom";
 import SectionForm from "../../Components/auth/login/SectionForm";
 import ArrowBackRoundedIcon from "@mui/icons-material/ArrowBackRounded";
+import SupportLinks from "../../Components/auth/SupportLinks";
 
 const OTP_LENGTH = 6;
 const RESEND_TIME = 120;
@@ -274,15 +275,7 @@ export default function SendOTP() {
             )}
           </div>
 
-          {/* Support */}
-          <div className="mt-10 border-t border-slate-100 pt-6 text-center">
-            <p className="text-xs text-slate-400">
-              نیاز به راهنمایی دارید؟
-              <Link to="/contact" className="mr-1 font-semibold text-blue-600">
-                تماس با پشتیبانی
-              </Link>
-            </p>
-          </div>
+          <SupportLinks />
         </section>
         {/* Desktop Image Section */}
         <SectionForm />
