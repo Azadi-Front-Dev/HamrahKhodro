@@ -1,9 +1,10 @@
 import { useState } from "react";
 import { Outlet } from "react-router-dom";
 
-import AdminSidebar from "./components/AdminSidebar";
-import AdminHeader from "./components/AdminHeader";
-import AdminBreadcrumb from "./components/AdminBreadcrumb";
+import AdminSidebar from "./components/Admin/AdminSidebar";
+import AdminHeader from "./components/Admin/AdminHeader";
+import AdminBreadcrumb from "./components/Admin/AdminBreadcrumb";
+import DashboardSidebar from "./components/Admin/DashboardSidebar";
 
 const AdminLayout = () => {
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
@@ -24,7 +25,12 @@ const AdminLayout = () => {
   return (
     <div dir="rtl" className="min-h-screen bg-slate-50 text-slate-800">
       {/* Sidebar */}
-      <AdminSidebar
+      {/* <AdminSidebar
+        collapsed={sidebarCollapsed}
+        mobileOpen={mobileSidebarOpen}
+        onClose={closeMobileSidebar}
+      /> */}
+      <DashboardSidebar
         collapsed={sidebarCollapsed}
         mobileOpen={mobileSidebarOpen}
         onClose={closeMobileSidebar}

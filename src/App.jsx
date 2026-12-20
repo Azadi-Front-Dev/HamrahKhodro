@@ -17,7 +17,7 @@ const routes = [
   { path: "/terms", element: <Terms /> },
   { path: "/signup", element: <Signup /> },
   { path: "/verify", element: <SendOTP /> },
-  { path: "/admin", element: <AdminLayout /> },
+  { path: "/Admin", element: <AdminLayout /> },
 ];
 function App() {
   const router = useRoutes(routes);

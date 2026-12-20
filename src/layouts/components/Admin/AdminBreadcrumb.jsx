@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { FiChevronLeft, FiHome } from "react-icons/fi";
-import { adminMenu } from "../../config/adminMenu";
+import { adminMenu } from "../../../config/adminMenu";
 
 const AdminBreadcrumb = () => {
   const location = useLocation();
