@@ -3,8 +3,10 @@ import { useForm } from "react-hook-form";
 import { Link, useNavigate } from "react-router-dom";
 import { zodResolver } from "@hookform/resolvers/zod";
 import SectionForm from "../../Components/auth/login/SectionForm";
+import SupportLinks from "../../Components/auth/SupportLinks";
 import { phoneSchema, otpSchema } from "../../Validators/LoginSchema";
 import Logo from "../../Components/Logo";
+import SupportPage from "../Support/SupportPage";
 
 export default function LoginPage() {
   const navigate = useNavigate();
@@ -135,14 +137,7 @@ export default function LoginPage() {
             </p>
           </div>
 
-          <div className="mt-10 border-t border-slate-100 pt-6 text-center">
-            <p className="text-xs text-slate-400">
-              نیاز به راهنمایی دارید؟
-              <Link to="/contact" className="mr-1 font-semibold text-blue-600">
-                تماس با پشتیبانی
-              </Link>
-            </p>
-          </div>
+          <SupportLinks />
         </section>
 
         {/* Desktop Image Section */}

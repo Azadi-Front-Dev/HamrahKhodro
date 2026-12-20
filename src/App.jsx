@@ -8,6 +8,7 @@ import { useRoutes } from "react-router-dom";
 import SendOTP from "./Pages/auth/SendOTP";
 import Terms from "./Pages/auth/Terms";
 import AdminLayout from "./layouts/AdminLayout";
+import SupportPage from "./Pages/Support/SupportPage";
 
 const routes = [
   // {path:'', element:<></>}
@@ -17,6 +18,7 @@ const routes = [
   { path: "/terms", element: <Terms /> },
   { path: "/signup", element: <Signup /> },
   { path: "/verify", element: <SendOTP /> },
+  { path: "/Support", element: <SupportPage /> },
   { path: "/Admin", element: <AdminLayout /> },
 ];
 function App() {
