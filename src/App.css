@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "Vazirmatn";
-  src: url("../public/Fonts/Vazir/Vazir.woff2") format("woff2");
+  src: url("/Fonts/Vazir/Vazir.woff2") format("woff2");
   font-weight: 900;
   font-style: normal;
   font-display: swap;
