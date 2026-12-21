@@ -44,7 +44,7 @@ export default function Terms() {
       <section className="relative overflow-hidden bg-blue-600">
         <div className="absolute -bottom-36 right-10 h-80 w-80 rounded-full bg-white/5" />
         <div className=" relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-          <div className="flex items-center justify-strat gap-5">
+          <div className="flex items-center justify-start gap-5">
             <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 text-white">
               <GavelRoundedIcon sx={{ fontSize: 30 }} />
             </div>
@@ -100,7 +100,7 @@ export default function Terms() {
 
           {/* Support Box */}
           <Link
-            to="/contact"
+            to="/Support"
             className="flex items-center justify-center mt-5 rounded-xl bg-blue-50 p-4 gap-2"
           >
             <SupportAgentRoundedIcon className="mb-2 text-blue-600" />

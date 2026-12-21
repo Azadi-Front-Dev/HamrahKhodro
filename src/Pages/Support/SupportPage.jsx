@@ -17,7 +17,7 @@ export default function SupportPage() {
   return (
     <main
       dir="rtl"
-      className="min-h-screen bg-slate-50 flex items-center justify-center p-4 sm:p-8"
+      className="min-h-screen bg-slate-50 flex items-start justify-center p-4 sm:p-8"
     >
       <div className="w-full max-w-5xl overflow-hidden rounded-3xl bg-white shadow-xl shadow-slate-200/60">
         {/* Header */}
