@@ -10,6 +10,7 @@ import SendOTP from "./Pages/auth/SendOTP";
 import Terms from "./Pages/auth/Terms";
 import AdminLayout from "./layouts/AdminLayout";
 import SupportPage from "./Pages/Support/SupportPage";
+import AddVehiclePage from "./Pages/Vehicles/AddVehiclePage";
 
 const routes = [
   { path: "/", element: <Home /> },
@@ -18,6 +19,7 @@ const routes = [
   { path: "/signup", element: <Signup /> },
   { path: "/verify", element: <SendOTP /> },
   { path: "/Support", element: <SupportPage /> },
+  { path: "/vehicles/register", element: <AddVehiclePage /> },
   { path: "/Admin/*", element: <AdminLayout /> },
   { path: "*", element: <Notfound /> },
 ];

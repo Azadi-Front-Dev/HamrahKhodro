@@ -128,7 +128,7 @@ export default function SupportPage() {
           </div>
 
           {/* Office Phone */}
-          <div className="mt-5 flex flex-col gap-5 rounded-2xl border border-slate-200 bg-gradient-to-l from-blue-50 to-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div className="mt-5 flex flex-col gap-5 rounded-2xl border border-slate-200 bg-linear-to-l from-blue-50 to-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div className="flex items-center gap-4">
               <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-blue-100 text-blue-600">
                 <FiPhoneCall size={27} />
